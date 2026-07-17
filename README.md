@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Bala Murugan
+# Hi 👋, I'm Bala Murugan S
 
 ### 💻 Frontend Developer | JavaScript Enthusiast | React Developer | Cloud Computing Learner
 
